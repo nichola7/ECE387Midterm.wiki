@@ -42,3 +42,5 @@ The speaker will play a tone using the tone function, basic code follows display
 ` tone(8, 104, 1000);`
 # The HC-05 Chip
 The most challenging part of the project is the Bluetooth chip and its functionality with the arduino. The diagram below shows how to connect the chip and the code used to interface with the arduino follows: 
+http://exploreembedded.com/wiki/Setting_up_Bluetooth_HC-05_with_Arduino
+![](http://exploreembedded.com/wiki/images/6/62/Bluetooth_HC-05_with_Arduino_bb.png)
