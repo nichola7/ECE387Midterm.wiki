@@ -38,3 +38,6 @@ The speaker connection is pretty straight forward, connect the correct end to gr
 ![](https://www.arduino.cc/en/uploads/Tutorial/Tone_Fritzing.png)
 ![](https://www.arduino.cc/en/uploads/Tutorial/Tone_Schematic.png)
 The tone melody was used and the schematics above are found here: https://www.arduino.cc/en/Tutorial/toneMelody 
+The speaker will play a tone using the tone function, basic code follows displaying the tone function and there are several variants of the that line of code throughout the program to create five different frequencies. 
+` tone(8, 104, 1000);`
+
