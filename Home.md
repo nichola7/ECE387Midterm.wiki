@@ -1,4 +1,4 @@
-Welcome to the ECE387Midterm wiki!
+![](https://www.arduino.cc/en/uploads/Tutorial/ExampleCircuit_sch.png)Welcome to the ECE387Midterm wiki!
 I wanted to do a project that was interesting as well as something I had at the very least some interest in. I like video games so I thought the idea of trying to connect a video game controller to an arduino through bluetooth was challenging enough for this class and went in that direction. I had a roadmap for the project: Connect 5 LEDs, with each corresponding to each of the colors on the PS4 rockband guitar controller (green, red, yellow, blue, orange). Then I would attach a piezo speaker to the system that would emit a different frequency corresponding to each button. 5 buttons equal 5 frequencies. Then I would attach the HC-05 chip to the arduino, hopefully figure out a way to interface that with the guitar and arduino and then have the arduino make the correct LED and frequency play out of the speaker when the correct input was read by the HC-05 chip. 
 
 First the LEDs:
