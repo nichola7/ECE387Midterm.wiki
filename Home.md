@@ -4,4 +4,4 @@ I wanted to do a project that was interesting as well as something I had at the 
 First the LEDs:
 
 The code and diagram for getting the arduino to control an LED can be found here: https://www.arduino.cc/en/tutorial/blink 
-This code will make the LED blink, the part in the code that turned the LED off was edited out so the light stays on.  
+This code will make the LED blink, the part in the code that turned the LED off was edited out so the light stays on. As can be seen in the diagram, the LED controlling is fairly straight forward. Connect the short side to a digital pin that can be set to HIGH and the long side needs to be grounded. 
