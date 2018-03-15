@@ -14,3 +14,21 @@ digitalWrite(13, HIGH); }
 A 220 Ohm resistor needs to be connected in series to the LED to prevent the LED from burning out. The LED needs to have its short side connected to a digital pin that can be set to HIGH or LOW and the long side needs to be grounded. Because more than one LED is used, a breadboard is needed so that all the LEDs (and other devices) can be connected to ground. ![](https://www.arduino.cc/en/uploads/Tutorial/ExampleCircuit_bb.png)
 There were 4 of this type of LEDs that were connected. A green, red, yellow, and blue LED. There was no orange specific LED so an RGB LED needed to be connected. How to connect and use the RGB LED can be found here: https://howtomechatronics.com/tutorials/arduino/how-to-use-a-rgb-led-with-arduino/
 Basically, the three pins corresponding to each of the three colors RGB need to be connected in series with a 220 ohm resistor than connected to a digital pin that can supply power. The fourth pin needs to be grounded. That schematic follows: ![](https://howtomechatronics.com/wp-content/uploads/2015/09/Circuit-Schematics_bb.png)
+The individual code to get this RGB LED to emit an orange color follows:
+
+int redPin= 7;
+int greenPin = 6;
+int bluePin = 5;
+void setup(){
+pinMode(redPin, OUTPUT);
+  pinMode(greenPin, OUTPUT);
+  pinMode(bluePin, OUTPUT);}
+void loop() {
+setColor(255, 0, 165);
+}
+void setColor(int redValue, int greenValue, int blueValue) {
+  analogWrite(redPin, redValue);
+  analogWrite(greenPin, greenValue);
+  analogWrite(bluePin, blueValue);
+}
+What is most interesting is that in my project, using the schematic and code from the links above, the green and blue LED values are switched. So in the set color Code the second number corresponds to blue and the third corresponds to green. 
