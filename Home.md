@@ -34,5 +34,7 @@ The individual code to get this RGB LED to emit an orange color follows:
 What is most interesting is that in my project, using the schematic and code from the links above, the green and blue LED values are switched. So in the set color Code the second number corresponds to blue and the third corresponds to green.
 
 # The Piezo Speaker: 
-The speaker connection is pretty straight forward, connect the correct end to ground the other side to power and a 220 ohm resistor in series to the power. That schematic follows:
+The speaker connection is pretty straight forward, connect the correct end to ground the other side to power. That schematic follows:
 ![](https://www.arduino.cc/en/uploads/Tutorial/Tone_Fritzing.png)
+![](https://www.arduino.cc/en/uploads/Tutorial/Tone_Schematic.png)
+The tone melody was used and the schematics above are found here: https://www.arduino.cc/en/Tutorial/toneMelody 
