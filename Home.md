@@ -44,3 +44,4 @@ The speaker will play a tone using the tone function, basic code follows display
 The most challenging part of the project is the Bluetooth chip and its functionality with the arduino. The diagram below shows how to connect the chip and the code used to interface with the arduino follows: 
 http://exploreembedded.com/wiki/Setting_up_Bluetooth_HC-05_with_Arduino
 ![](http://exploreembedded.com/wiki/images/6/62/Bluetooth_HC-05_with_Arduino_bb.png)
+The biggest roadblock that could not be overcome was the ultimate connection of the controller to the chip. The chip was attempted to be moved to master mode and the controller connected but that failed. Ultimately, this is where the project ended. Unable to connect the controller the specific inputs that would control the separate LEDs and sounds could not be determined. 
